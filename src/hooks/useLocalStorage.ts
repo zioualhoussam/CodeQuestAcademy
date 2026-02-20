@@ -15,11 +15,6 @@ export function useLocalStorage<T>(key: string, initialValue: T) {
 
   const [storedValue, setStoredValue] = useState<T>(readValue());
 
-  useEffect(() => {
-    // This effect is only for SSR compatibility
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [readValue]);
-
   const setValue = (value: T | ((val: T) => T)) => {
     try {
       const valueToStore = value instanceof Function ? value(storedValue) : value;
@@ -37,7 +32,7 @@ export function useLocalStorage<T>(key: string, initialValue: T) {
 
     window.addEventListener('storage', handleStorageChange);
     return () => window.removeEventListener('storage', handleStorageChange);
-  }, []);
+  }, [readValue]);
 
   return [storedValue, setValue] as const;
 }
