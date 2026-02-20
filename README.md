@@ -1,46 +1,83 @@
-# Getting Started with Create React App
+# CodeQuest Academy
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive educational game built with React that teaches programming concepts through engaging lessons and challenges.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Multi-page Application**: Home, Dashboard, Lessons, Profile, Settings
+- **Interactive Lessons**: Hands-on coding challenges with real-time feedback
+- **Progress Tracking**: XP system, levels, and achievements
+- **Gamification**: Points, badges, and learning streaks
+- **Responsive Design**: Works seamlessly on desktop and mobile
+- **Modern UI**: Built with Material-UI components
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **React 19** - Modern React with hooks and context
+- **TypeScript** - Type-safe development
+- **Material-UI** - Beautiful UI components
+- **React Router** - Client-side routing
+- **Framer Motion** - Smooth animations
+- **React Hook Form** - Form handling
+- **Yup** - Form validation
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js 16+ 
+- npm or yarn
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+git clone https://github.com/zioualhoussam/CodeQuestAcademy.git
+cd CodeQuestAcademy
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Running the App
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm start
+```
 
-### `npm run eject`
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### Building for Production
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm run build
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Pages
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+- **Home**: Welcome screen with featured lessons
+- **Dashboard**: Track your learning progress and achievements
+- **Lessons**: Browse and filter educational content
+- **Profile**: Manage your account and export progress
+- **Settings**: Customize your learning experience
 
-## Learn More
+## Educational Content
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The app includes lessons covering:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **JavaScript Fundamentals**: Variables, functions, data types
+- **React Basics**: Components, props, state management
+- **Problem Solving**: Algorithmic thinking and debugging
+
+## Gamification
+
+- Earn XP for completing lessons and challenges
+- Level up as you progress
+- Unlock achievements for milestones
+- Track your learning statistics
+
+## Deployment
+
+This project is deployed on Vercel:
+[Live Demo](https://codequest-academy.vercel.app)
+
+## License
+
+This project is licensed under the MIT License.
